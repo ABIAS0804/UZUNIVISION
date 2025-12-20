@@ -1,2 +1,2 @@
 # UZUNIVISION
-Uma plataforma que apresenta conteudos que irao facilitar a vida dos estudantes universitarios, na informacao e nos metodos de estudo
+Uma plataforma que apresenta conteudos que irão facilitar a vida dos estudantes universitários, na informação e nos métodos de estudo
